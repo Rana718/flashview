@@ -1,0 +1,72 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+
+# Test binary, built with `go test -c`
+*.test
+*/build/
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Dependency directories (remove the comment below to include it)
+# vendor/
+
+# Go workspace file
+go.work
+
+# Environment variables
+.env
+
+# Database backups
+db/backup/
+
+# Schema snapshots (internal state)
+db/migrations/.snapshots/
+
+# IDE files
+# .vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.kiro/
+.commandcode/
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+not_tests
+
+# Migration files (uncomment if you don't want to track them)
+# db/migrations/
+
+# SQLC generated files
+# **/FlashORM_gen/
+
+# Logs
+*.log
+
+testss/
+test/speed_test
+build/
+
+.exe
+
+# Private/local config - never commit
+.claude/
+.codegraph/
+.mcp.json
+AGENTS.md
+opencode.jsonc
+docs/superpowers/
